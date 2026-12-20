@@ -1,12 +1,12 @@
 <h1 align="center">Hey, I'm Warren!</h1>
 
-<h3 align="left">I like coding simple to solve hard problems. I also try and put a bit of my identity into anything I do. Here are some examples:</h3>
+<h3 align="left">I'm an aspiring software engineer who tries to put my identity into anything I do. Here are some examples:</h3>
 
-- As an avid gamer, I like hosting VALORANT tournaments among friends. I got inspired by my C++ coursework to build an app to handle the VALORANT's map ban system.
+- Professionally, I'm a software engineer intern on the SELECT team at DoiT, where we optimize data warehousing for Snowflake and Databricks customers. I'm also an incoming software development engineer intern at Amazon next summer!
 
-- In my spare time, I make montages to showcase cool moments of my life. Honouring that, I’m collaborating on [WAT.ai's ClipABit](https://github.com/ClipABit), a semantic search tool to find video clips when editing, because that's always a pain!
+- As an avid gamer, I like hosting VALORANT tournaments among friends. I've used C++, TypeScript, and Go to create tools that facilitate tournaments and set up fantasy systems on Discord server.
 
-- Ask me about React, Python, and any Azure cloud concepts (I'm AI-900 and AZ-900 certified). Do not ask me about my Youtube channel, where 15-year-old me was, unfortunately, more than happy to show off his "Getting Gud at Bedwars: Ninja Bridging!" video.
+- In my spare time, I make montages to showcase cool moments of my life. I collaborated on researching and developing the facial recognition pipeline of [WAT.ai's ClipABit](https://github.com/ClipABit), a semantic search tool to find video clips when editing.
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
